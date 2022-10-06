@@ -5,7 +5,7 @@ flowchart TB
 
 subgraph Arquitectura[Arquitectura fichadas]
     ac[App:Access Control]
-    sql[SQL Server:DB=Hospital]
+    sql[SQLServer:DB=Hospital]
     mongo[MongoDB:RRHH:fichadas]
     sync[App:Sync Fichador]
     geodas[App:Geodas]
