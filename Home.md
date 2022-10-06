@@ -1,5 +1,7 @@
 ## Arquitectura
 
+Para conocer la arquitectura de todo el proceso de fichadas ir a [Diagrama-de-sistemas-de-fichadas](Diagrama-de-sistemas-de-fichadas)
+
 ```mermaid
 flowchart TB
 
