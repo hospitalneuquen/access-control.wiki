@@ -31,7 +31,7 @@ end
 
 En el access control se encolan mensajes por medio del llamado a `<queue>.add(UN_ID_DE_EVENTO, data)` y es recibido por el metodo que tenga como annotation/decorator `@Processor(UN_ID_DE_EVENTO)`. 
 
-### Veamos un ejemplo
+### Ejemplo
 
 ```
 //devices-sync.controller.ts
